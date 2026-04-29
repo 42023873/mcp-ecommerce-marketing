@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "ecommerce-marketing-mcp"
+version = "0.1.0"
+description = "MCP server with ecommerce marketing skills"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "anthropic>=0.40.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+ecommerce-marketing-mcp = "ecommerce_marketing_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
